@@ -1,4 +1,4 @@
-# Getting Started
+## Installing
 ### MacOS:
 1. Go to the [Darkroom Website](http://darkroom.js.org) and download the latest version for macOS
 1. Unzip the file
