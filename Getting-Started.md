@@ -3,13 +3,13 @@
 1. Go to the [Darkroom Website](http://darkroom.js.org) and download the latest version for macOS
 1. Unzip the file
 1. Drag Darkroom.app to your applications folder
-1. **IMPORTANT**: Right click, and select open. DO NOT double click to open.
+1. **IMPORTANT**: Right click, and select open. DO NOT double click to open. See [The Unidentified Developer Message](The-Unidentified-Developer-Message).
 
 
 ### Windows 10:
 1. Go to the [Darkroom Website](http://darkroom.js.org) and download the latest version for Windows 10
 1. run Darkroom-x.x.x.Setup.exe and wait for it to install.
-1. You may be told that windows cannot validate the software, if so:
+1. You may get [The Unidentified Developer Message](The-Unidentified-Developer-Message), if so:
   * Press more info
   * Click `Run anyways`
 
