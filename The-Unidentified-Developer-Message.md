@@ -9,3 +9,6 @@ The [Getting Started Guide](getting-started) includes instructions:
 ***
 
 ![windows unsigned warning](https://github.com/ajzat34/darkroom/blob/master/docs/image/wiki/win10_warning.png)
+
+## The security
+The reason for this message is to prevent hackers from adding malicious code to someone else's software, but as long as you downloaded it from https://darkroom.js.org or https://github.com/ajzat34/darkroom you can be reasonably sure that it's safe to run.
