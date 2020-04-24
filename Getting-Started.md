@@ -18,4 +18,4 @@
 1. see readme.md for info on building it yourself
 
 ## Updating:
-Open Darkroom should always automatically update itself (for non-prerelease versions). But if you need to manually update for some reason, just download the latest version and re-instal. On windows, simply run the darkroom-xxx-setup.exe again, on mac replace Darkroom.app with the new version.
+Open Darkroom should always automatically update itself (for non-prerelease versions). But if you need to manually update for some reason, just download the latest version and re-instal. On windows, simply run darkroom-xxx-setup.exe again, on mac replace Darkroom.app with the new version.
