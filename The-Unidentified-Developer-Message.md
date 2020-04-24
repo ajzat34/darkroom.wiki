@@ -6,4 +6,6 @@ The [Getting Started Guide](getting-started) includes instructions:
 * `MacOS`: Right/Control click the icon, and click open instead of double clicking. [Apple's Instructions](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac)
 * `Windows 10`: Click `more info` and `Run Anyways`
 
+***
+
 ![windows unsigned warning](https://github.com/ajzat34/darkroom/blob/master/docs/image/wiki/win10_warning.png)
