@@ -10,4 +10,4 @@ Convert to an uncompressed 16bit tiff
 * This will preserve increased color depth for editing
 * Other software will have better support for camera corrections
 * MacOS: preview can convert most raw images to a 16bit tiff
-* Windows/Linux: UFRaw or UFRaw+Gimp can be used for raw conversion
+* Windows/Linux: UFRaw or UFRaw+Gimp can be used for raw conversion. ImageMagik might work too.
