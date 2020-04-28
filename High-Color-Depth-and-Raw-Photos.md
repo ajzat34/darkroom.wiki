@@ -1,5 +1,7 @@
-## High Color Depth Images
+## High Color Depth Images (16+ bit)
 As of 0.9.0 darkroom can open 8, 16, or 32 bit uncompressed Tiff files. Upon opening an image with a 16+ bit color depth, the 16bit developer widget will become available.
+
+`note:` 10 bit files are almost always 16 bit
 
 ## Raw Files
 Currently most raw files will not open
